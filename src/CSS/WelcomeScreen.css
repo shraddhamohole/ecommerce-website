@@ -1,0 +1,78 @@
+/* Use professional fonts */
+body, html {
+  font-family: 'Inter', 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.welcome-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.welcome-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Subtle overlay */
+  z-index: 0;
+}
+
+.logo {
+  width: 420px;
+  max-width: 60%;
+  margin-bottom: 20px;
+  z-index: 1;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  z-index: 1;
+}
+
+.welcome-button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #ffffff;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+
+.welcome-button:hover {
+  background-color: #f0f0f0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .tagline {
+    font-size: 1.2rem;
+    padding: 0 10px;
+  }
+
+  .welcome-button {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+
+  .logo {
+    width: 400px;
+  }
+}
