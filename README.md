@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# ecommerce-website
+A responsive and user-friendly e-commerce web application featuring product browsing, user authentication, shopping cart, and secure checkout. Built with modern technologies to deliver a smooth online shopping experience.
+>>>>>>> 3fb45e5e2fce744d822cc13a8cdbf39f5042e4bc
